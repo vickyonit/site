@@ -2,6 +2,7 @@
 title: "My Wi‑Fi was slow 15 feet from the router. Here is what actually fixed it."
 description: "How I went from about 20 Mbps to about 180 Mbps at home on an Airtel fibre router, by measuring first, fixing two hidden settings, getting off a crowded channel and pairing the mesh units I already had."
 date: "2026-12-03"
+featured: 3
 ---
 My desk is maybe 10 to 15 feet from the router. One wall in between. That should be nothing.
 

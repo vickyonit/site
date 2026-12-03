@@ -2,7 +2,6 @@
 title: "Why our WhatsApp agents run on Gemini, and what customers use them for"
 description: "Why I chose Gemini for WhatsApp agents, and what two real customers did with them."
 date: "2026-11-04"
-featured: 3
 ---
 Since mid-2025 I've been building AI agents on top of Peach. Here's the model I chose and what customers actually did with the agents.
 

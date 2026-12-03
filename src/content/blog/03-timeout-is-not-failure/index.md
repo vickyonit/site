@@ -2,6 +2,7 @@
 title: "Most of our agent conversations end as \"timeout\". That isn't failure."
 description: "Why most WhatsApp agent conversations end by going quiet, and what I measure instead of a resolution rate."
 date: "2026-11-04"
+featured: 2
 ---
 Over the last 90 days, our newest kind of agent, the autonomous agent, handled a couple of thousand WhatsApp conversations. Roughly 8 in 10 ended with the status "timeout". Fewer than 1 in 10 were escalated to a person, and the rest were still open. None were marked "completed" by the agent, and none failed.
 
