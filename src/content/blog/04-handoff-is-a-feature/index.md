@@ -1,6 +1,7 @@
 ---
 title: "Handoff is a feature, not a failure"
 description: "How our agents pass a conversation to a person or to another agent, and what travels with it."
+date: "2026-11-04"
 featured: 1
 ---
 Handoff is where agent systems show their seams. An agent that can't pass work on either fails customers quietly or pretends to know things it doesn't.

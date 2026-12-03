@@ -1,6 +1,7 @@
 ---
 title: "Nobody knew what was happening on the shared WhatsApp number"
 description: "Small businesses run support from one shared WhatsApp number. How I gave owners visibility through their own AI assistant."
+date: "2026-11-04"
 ---
 Lots of small businesses run customer service from a single WhatsApp Business app number, shared across several people. The phone sits with whoever is free. Nobody knows what's happening on it, including the owner. What are customers asking? How are staff replying? Are people being kept waiting? The information exists, but it's spread across phones and chat histories that nobody can search.
 

@@ -1,6 +1,7 @@
 ---
 title: "How I stopped getting lost while prompting coding agents"
 description: "When instructing coding agents, my thoughts used to be everywhere. How I moved from scattered prompts to clear direction."
+date: "2026-11-24"
 ---
 Whenever I sat down to instruct a coding agent, my thoughts would go in five directions at once.
 

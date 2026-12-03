@@ -1,6 +1,7 @@
 ---
 title: "From async interviews to WhatsApp agents: how each product led to the next"
 description: "InterviewPass, Gumstack, Peach. What went wrong with each, and what pointed to the next."
+date: "2026-11-04"
 featured: 4
 ---
 

@@ -1,6 +1,7 @@
 ---
 title: "Agents that know when to ask"
 description: "An agent told a customer it would get back to them, and never asked anyone. What I changed, and what the numbers showed."
+date: "2026-11-16"
 ---
 I came across a conversation that bothered me. A customer had asked about a product, and our agent replied, "Let me check with our store expert and get back to you." It read fine. Except the agent never actually asked anyone. Nothing in the system was going to bring that conversation back. The customer was left waiting on a promise nobody was keeping.
 

@@ -1,0 +1,28 @@
+---
+// One card per series: its title, part count and a link to the overview.
+// The parts themselves are listed on the overview page, not repeated here.
+interface Props {
+  id: string;
+  title: string;
+  totalParts: number;
+}
+const { id, title, totalParts } = Astro.props;
+---
+
+<a
+  href={`/blog/series/${id}`}
+  class="relative group block p-4 rounded-lg border border-black/15 dark:border-white/20 hover:bg-black/5 dark:hover:bg-white/5 transition-colors"
+>
+  <span class="text-[10px] uppercase font-semibold tracking-wider px-2 py-0.5 rounded border border-black/15 dark:border-white/20 bg-black/5 dark:bg-white/5 text-black/80 dark:text-white/80">
+    Series &bull; {totalParts} Parts
+  </span>
+  <div class="mt-2 font-semibold text-black dark:text-white">
+    {title}
+  </div>
+  <p class="text-sm text-black/70 dark:text-white/70 mt-1">
+    Building a production customer support agent with a zero-dependency runtime in pure Python. From strict turn invariants and zero-trust auth to local markdown RAG, OpenTelemetry, and FastAPI deployment.
+  </p>
+  <div class="mt-3 text-xs font-medium text-black/60 dark:text-white/60 group-hover:text-black dark:group-hover:text-white transition-colors">
+    View all parts &rarr;
+  </div>
+</a>

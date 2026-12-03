@@ -1,6 +1,7 @@
 ---
 title: "Over-scripting our support bot made it worse"
 description: "We scripted our support bot tightly, and it gave a correct answer that was useless. What I changed, and why loosening the script isn't the same as losing control."
+date: "2025-01-24"
 ---
 I've always told people not to over-control language models. Then I looked at our support bot and realised we'd done exactly that.
 

@@ -1,6 +1,7 @@
 ---
 title: "Giving every coding agent its own copy of the app"
 description: "How we run several branches and several AI coding sessions at once without them breaking each other."
+date: "2026-11-04"
 ---
 As more of our code is written with AI coding agents, the limit stopped being the model. It became the environment around it.
 
