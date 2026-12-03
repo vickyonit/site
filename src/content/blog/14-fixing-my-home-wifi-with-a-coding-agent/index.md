@@ -118,6 +118,5 @@ Frozen calls were the whole reason I started. With this much headroom, they shou
 - **A mesh unit goes halfway, not next to you.** It can only pass on what it receives.
 - **Empty channels are not free.** The radar shared ones were empty for a reason, and some devices cannot use them.
 - **If a mesh will not pair, reset it** before you spend an evening pressing WPS buttons.
-- **Change the router's admin password.** Mine was still the default. That one is on my list for today.
 
 What I liked most about doing this with an agent was not that it knew some secret router setting. It was the discipline. It took a measurement before every change, made one change, and measured again. That is exactly what I skip when I am frustrated and just want my call to stop freezing.
